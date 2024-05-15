@@ -1,5 +1,6 @@
 ![GitHub tag (latest SemVer)](https://img.shields.io/github/v/tag/gamersoft24/software?label=Latest%20Release%3A) &nbsp; ![GitHub last commit](https://img.shields.io/github/last-commit/gamersoft24/software?color=red&label=Last%20Commit%3A) &nbsp;![GitHub commit activity](https://img.shields.io/github/commit-activity/w/gamersoft24/software?color=blueviolet&label=Commit%20Activity%3A)
- &nbsp;![GitHub](https://img.shields.io/github/license/gamersoft24/software?color=greenpurple&label=License%3A)
+ &nbsp;![GitHub](https://img.shields.io/github/license/gamersoft24/software?color=greenpurple&label=License%3A) &nbsp;![GitHub repo size](https://img.shields.io/github/repo-size/GamerSoft24/Software?color=brown&label=Repository%20Size%3A)
+ &nbsp;![Github Created At](https://img.shields.io/github/created-at/GamerSoft24/Software?color=yellow&label=Created%20On%3A)
 
 ## PySoft:
 This is **where** I will be *storing all* of ***my and some of Okmeque1's*** Python codes and programs.
