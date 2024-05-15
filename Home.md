@@ -1,1 +1,1 @@
-Welcome to the Software wiki!
+Welcome to the Software Wiki!
