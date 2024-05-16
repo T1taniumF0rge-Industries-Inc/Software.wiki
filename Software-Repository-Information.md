@@ -2,6 +2,8 @@
  &nbsp;![GitHub](https://img.shields.io/github/license/gamersoft24/software?color=greenpurple&label=License%3A) &nbsp;![GitHub repo size](https://img.shields.io/github/repo-size/GamerSoft24/Software?color=brown&label=Repository%20Size%3A) &nbsp;![GitHub language count](https://img.shields.io/github/languages/count/GamerSoft24/Software?color=white&label=Languages%3A)
  &nbsp;![Github Created At](https://img.shields.io/github/created-at/GamerSoft24/Software?color=yellow&label=Created%20On%3A)
 
+# `Software` Repository:
+
 ## PySoft:
 This is **where** I will be *storing all* of ***my and some of Okmeque1's*** Python codes and programs.
 
@@ -49,3 +51,9 @@ This is **where** I will be *storing all* of the ***useful*** programs' (and gam
 This is **where** this `Software` repository's ***configuration files*** will be *stored*.
 
 *For* **direct access**, [click here!](https://github.com/GamerSoft24/Software/tree/Main/.github)
+
+# Must-reads for `Software` Repository:
+
+## ⚠️ Antivirus detection for InstallerSoft:
+
+Some of our programs in the [`InstallerSoft/Windows`](https://github.com/GamerSoft24/Software/tree/Main/InstallerSoft) folder will report to most AV's as being viruses. However, unless a program is *explicitely* marked as a virus, you can trust this repository. Some installers will even come with *.nsi files so that you may check what the script is made out of, for any type of *sneaky* viruses. If you're not happy with this, then leave the repository.
