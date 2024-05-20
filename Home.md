@@ -63,7 +63,7 @@ Some of our programs in the [`InstallerSoft/Windows`](https://github.com/GamerSo
 
 # License for `Software` repository:
 
-## BSD 3-Clause License
+## BSD 3-Clause License:
 
 Copyright (c) 2024, GamerSoft24
 
