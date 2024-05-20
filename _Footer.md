@@ -1,1 +1,1 @@
-© GamerSoftware Corporation™. All rights reserved.
+© GamerSoftware Corporation™
