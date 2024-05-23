@@ -1,0 +1,1 @@
+© GamerSoftware Corporation™
