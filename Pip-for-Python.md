@@ -2,7 +2,7 @@
 
 ## About pip/pip3:
 
-Pip (or Preferred Installer Program) is the [package installer](https://packaging.python.org/guides/tool-recommendations/) for Python. You can use pip to install packages (like Pillow or Pygame) from the [Python Package Index](https://pypi.org/) and other indexes.
+Pip (or Preferred Installer Program) is the [package installer](https://packaging.python.org/guides/tool-recommendations/) for Python. You can use pip to install packages (like Pillow or Pygame) from the [Python Package Index](https://pypi.org/) and other indexes. Pip3 is just pip but running on Python above version 3.0.0.
 
 ## Install pip:
 
