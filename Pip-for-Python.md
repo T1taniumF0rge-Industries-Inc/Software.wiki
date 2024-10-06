@@ -6,7 +6,7 @@ PIP (or Preferred Installer Program) is the [package installer](https://packagin
 
 ## Install pip/pip3:
 
-To install pip/pip3, you to go to [Pypa's PIP repository](https://github.com/pypa/pip) or to [Pypa's PIP website](https://pip.pypa.io/en/stable/installation/) and follow the instructions on how to install PIP if you don't have it on your PC although most of the Python interpreters will install PIP automatically.
+To install pip/pip3, you to go to [Pypa's repository](https://github.com/pypa/pip) or to [Pypa's website](https://pip.pypa.io/en/stable/installation/) and follow the instructions on how to install pip/pip3 if you don't have it on your PC although most of the Python3 interpreters will install pip3 automatically.
 
 ## Use pip/pip3 to install modules:
 
