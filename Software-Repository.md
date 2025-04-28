@@ -2,58 +2,134 @@
  &nbsp;![GitHub](https://img.shields.io/github/license/gamersoft24/software?color=brown&label=License%3A) &nbsp;![GitHub repo size](https://img.shields.io/github/repo-size/GamerSoft24/Software?color=green&label=Repository%20Size%3A) &nbsp;![GitHub language count](https://img.shields.io/github/languages/count/GamerSoft24/Software?color=white&label=Languages%3A)
  &nbsp;![Github Created At](https://img.shields.io/github/created-at/GamerSoft24/Software?color=yellow&label=Created%20On%3A)
 
-# `Software` Repository:
+# [`Software`] Repository
 
-## PySoft:
+### 🎉🎉 We have reached 1000 commits! -> *Next milestone 1500 commits?* 🎉🎉 
+
+**REP-SET II**, *`Version 3.1.5b`*
+
+## [`PySoft:`]
 This is **where** I will be *storing all* of ***my and some of Okmeque1's*** Python codes and programs.
 
 *For* **direct access**, [click here!](https://github.com/GamerSoft24/Software/tree/Main/PySoft)
 
-## VBSoft:
+## [`VBSoft:`]
 This is **where** I will be *storing all* of ***my*** VBS (Windows Visual Basic Script) codes and programs.
 
-***WARNING!*** The VBS codes are *more towards **pranks*** but Windows might detect it as a virus. Be careful though as the [`/VBSoft/Deadly`](https://github.com/GamerSoft24/Software/tree/Main/VBSoft/Deadly) folder, the codes there are actually ***deadly*** and can *crash your RAM* in just a **few seconds running.** 
+> [!CAUTION]
+> 
+> The VBS codes are *more towards **pranks*** but Windows might detect it as a virus. Be careful though as the [`/VBSoft/Deadly`](https://github.com/GamerSoft24/Software/tree/Main/VBSoft/Deadly) folder, the codes there are actually ***deadly*** and can *crash your RAM* in just a **few seconds running.** We will ***not*** be liable for **any damages caused by any scripts in the `VBSoft` folder *in your possession! (this includes, but is not limited to, modification, execution or download of the files)***
 
 *For* **direct access**, [click here!](https://github.com/GamerSoft24/Software/tree/Main/VBSoft)
 
-## HTMLSoft:
+## [`HTMLSoft:`]
 
 This is **where** I will be *storing all* of ***my*** HTML (HyperText Markup Language) codes and programs.
 
-*For* **direct  access**, [click here!](https://github.com/GamerSoft24/Software/tree/Main/HTMLSoft)
+*For* **direct access**, [click here!](https://github.com/GamerSoft24/Software/tree/Main/HTMLSoft)
 
-## CPPSoft:
+## [`CPPSoft:`]
 
 This is **where** I will be *storing all* of ***my*** C & C++ codes and programs although it's name is CPPSoft (C++ Software).
 
 The codes will be more *focused* on **C++** rather then **C** and also there will be lots of codes working with external devices, like NodeMCU boards.
 
-It is recommended to have [Arduino IDE](https://www.arduino.cc/en/software) installed on your PC as a lot of programs will require it. Please check the ["Programs.md"](https://github.com/GamerSoft24/Software/blob/Main/Programs.md) file for informations about programs requiring Arduino IDE.
+> [!TIP]
+> 
+> It is recommended to have [Arduino IDE](https://www.arduino.cc/en/software) installed on your PC as a lot of programs will require it. Please check the ["Programs.md"](https://github.com/GamerSoft24/Software/blob/Main/Programs.md) file for informations about programs requiring Arduino IDE.
 
 *For* **direct access**, [click here!](https://github.com/GamerSoft24/Software/tree/Main/CPPSoft)
 
-## BatchSoft:
+## [`BatchSoft:`]
 
 This is **where** I will be *storing all* of ***my*** Batchfile codes and programs.
 
 *For* **direct access**, [click here!](https://github.com/GamerSoft24/Software/tree/Main/BatchSoft)
 
-***WARNING!*** The codes in [`/BatchSoft/DestroyPC`](https://github.com/GamerSoft24/Software/tree/Main/BatchSoft/DestroyPC) folder are ***SUPER deadly*** and can *destroy your computer* and splash a bluescreen on your screen.
+> [!CAUTION]
+> The codes in [`/BatchSoft/DestroyPC`](https://github.com/GamerSoft24/Software/tree/Main/BatchSoft/DestroyPC) folder are ***SUPER deadly*** and can *destroy your computer* and splash a bluescreen on your screen. We will ***not*** be liable for **any damages caused by any scripts in the `BatchSoft/DestroyPC` folder *in your possession! (this includes, but is not limited to, modification, execution or download of the files)***
 
-## InstallerSoft:
+## [`InstallerSoft:`]
 
 This is **where** I will be *storing all* of the ***useful*** programs' (and games') installers.
 
 *For* **direct access**, [click here!](https://github.com/GamerSoft24/Software/tree/Main/InstallerSoft)
 
-## .github:
+## [`MinecraftSoft:`]
+
+This is **where** I will be *storing all* of ***my*** Minecraft modpacks.
+
+*For* **direct access**, [click here!](https://github.com/GamerSoft24/Software/tree/Main/MinecraftSoft)
+
+## [`MovieSoft:`]
+
+This is **where** I will be *storing all* of ***my and Okmeque1's collection of*** movies, films, videos and even music and audio files.
+
+*For* **direct access**, [click here!](https://github.com/GamerSoft24/Software/tree/Main/MovieSoft)
+
+## [`HackSoft:`]
+
+This is **where** I will be *storing all* of ***my*** hacks that I may use in games. 
+
+> [!IMPORTANT]
+> *These hacks should only be used for* **educational purposes** *and* **testing purposes *only*** *and should not be used to ruin other people's gameplay.* We will ***not*** be liable for **any damages caused by any files in the `HackSoft` folder *in your possession! (this includes, but is not limited to, modification, execution or download of the files)*** Thank you for understanding.
+
+*For* **direct access**, [click here!](https://github.com/GamerSoft24/Software/tree/Main/HackSoft)
+
+## [`RepoSoft:`]
+
+This is **where** I will be *storing all* of ***the repositories across GitHub*** that are useful to me and Okmeque1, and that might be useful to you.
+
+*For* **direct access**, [click here!](https://github.com/GamerSoft24/Software/tree/Main/RepoSoft)
+
+## [`OkmequeSoft:`]
+
+This is **where** I will be *storing all* of ***the migrated and updated files from the [`Okmeque1/Software`] repository.***
+
+*For* **direct access**, [click here!](https://github.com/GamerSoft24/Software/tree/Main/OkmequeSoft)
+
+## [`OfficeSoft:`]
+
+This is **where** I will be *storing all* of the ***office files I use at work.***
+
+*For* **direct access**, [click here!](https://github.com/GamerSoft24/Software/tree/Main/OfficeSoft)
+
+## [`PictureSoft:`]
+
+This is **where** I will be *storing all* of the **unique pictures I find interesting.**
+
+*For* **direct access**, [click here!](https://github.com/GamerSoft24/Software/tree/Main/PictureSoft)
+
+## [`.github:`]
 
 This is **where** this `Software` repository's ***configuration files*** will be *stored*.
 
 *For* **direct access**, [click here!](https://github.com/GamerSoft24/Software/tree/Main/.github)
 
-# Must-reads for `Software` Repository:
+# Must-reads for `Software` Repository!
 
-## ⚠️ Antivirus detection for InstallerSoft:
+## InstallerSoft AV Virus Detections:
 
-Some of our programs in the [`InstallerSoft/Windows`](https://github.com/GamerSoft24/Software/tree/Main/InstallerSoft) folder will report to most AV's as being viruses. However, unless a program is *explicitely* marked as a virus, you can trust this repository. Some installers will even come with *.nsi files so that you may check what the script is made out of, for any type of *sneaky* viruses. If you're not happy with this, then leave the repository.
+> [!WARNING]
+>
+> Some of our programs in the [`InstallerSoft/Windows`](https://github.com/GamerSoft24/Software/tree/Main/InstallerSoft) folder will report to most AV's as being viruses. However, unless a program is *explicitely* marked as a virus, you can trust this repository. Some installers will even come with *.nsi files so that you may check what the script is made out of, for any type of *sneaky* viruses. We will ***not*** be liable for **any damages caused by any programs in the `InstallerSoft/Windows` folder *in your possession! (this includes, but is not limited to, modification, execution or download of the files)*** If you're not happy with this, then leave the repository.
+
+## Amount of programming languages:
+
+> [!NOTE]
+>
+> In GitHub, there is this section of the repository where it shows the amount of programming languages in percentages. However these may be incorrect, as some of our uploads in InstallerSoft and RepoSoft sometimes causes certain languages to rise and fall.
+>
+> ![image](https://github.com/user-attachments/assets/09f93568-4474-4c23-8f0a-be5c7b187b12)
+>
+>The main coding language in this repository is Python ([PySoft](https://github.com/GamerSoft24/Software/tree/Main/PySoft)), although we do have secondary coding languages like C++ ([CPPSoft](https://github.com/GamerSoft24/Software/tree/Main/CPPSoft)), Windows Batchfile ([BatchSoft](https://github.com/GamerSoft24/Software/tree/Main/BatchSoft)), Windows Visual Basic Script ([VBSoft](https://github.com/GamerSoft24/Software/tree/Main/VBSoft)), HyperText Markup Language ([HTMLSoft](https://github.com/GamerSoft24/Software/tree/Main/HTMLSoft)), hacks with varying languages in HackSoft ([HackSoft](https://github.com/GamerSoft24/Software/tree/Main/HackSoft)), Java (coming soon), JavaScript (coming soon), possibly TypeScript (coming soon), etc...
+
+## Program Chart:
+
+For easy access to all working files and programs in this repository, use the [program chart](https://github.com/GamerSoft24/Software/tree/Main/Programs.md)
+
+## Licensing Agreement:
+
+This repository is licensed under the </ins>**BSD3**</ins> License.
+
+To use any program or file in this repository, you must agree to the **[license](/LICENSE)** and its terms o
