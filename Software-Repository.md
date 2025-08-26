@@ -1,20 +1,21 @@
 ![GitHub tag (latest SemVer)](https://img.shields.io/github/v/tag/gamersoft24/software?label=Latest%20Release%3A) &nbsp; ![GitHub last commit](https://img.shields.io/github/last-commit/gamersoft24/software?color=red&label=Last%20Commit%3A) &nbsp;![GitHub commit activity](https://img.shields.io/github/commit-activity/w/gamersoft24/software?color=blueviolet&label=Commit%20Activity%3A)
- &nbsp;![GitHub](https://img.shields.io/github/license/gamersoft24/software?color=brown&label=License%3A) &nbsp;![GitHub repo size](https://img.shields.io/github/repo-size/GamerSoft24/Software?color=green&label=Repository%20Size%3A) &nbsp;![GitHub language count](https://img.shields.io/github/languages/count/GamerSoft24/Software?color=white&label=Languages%3A)
- &nbsp;![Github Created At](https://img.shields.io/github/created-at/GamerSoft24/Software?color=yellow&label=Created%20On%3A)
+ &nbsp;![GitHub repo size](https://img.shields.io/github/repo-size/GamerSoft24/Software?color=green&label=Repository%20Size%3A) &nbsp;![GitHub commit activity](https://img.shields.io/badge/Clone%20Size-41.2GB-066990) &nbsp; ![GitHub commit activity](https://img.shields.io/badge/Repository%20Status-Semi%20Active-yellow) &nbsp;![Github Created At](https://img.shields.io/github/created-at/GamerSoft24/Software?color=yellow&label=Created%20On%3A)
 
 # [`Software`] Repository
-
-### 🎉🎉 We have reached 1000 commits! -> *Next milestone 1500 commits?* 🎉🎉 
+### 🎉🎉 We have reached 1000 commits!! -> *Next milestone 2000 commits!* 🎉🎉 
 
 **REP-SET II**, *`Version 3.1.5b`*
 
+> [!IMPORTANT]
+> The ["Programs.md"](https://github.com/GamerSoft24/Software/blob/Main/Programs.md) file has most but not every single resource available in the repository. Feel free to open an issue if you are unable to find what you want!
+
 ## [`PySoft:`]
-This is **where** I will be *storing all* of ***my and some of Okmeque1's*** Python codes and programs.
+This is **where** I and Okmeque1 will be *storing all* of ***our*** Python codes and programs.
 
 *For* **direct access**, [click here!](https://github.com/GamerSoft24/Software/tree/Main/PySoft)
 
 ## [`VBSoft:`]
-This is **where** I will be *storing all* of ***my*** VBS (Windows Visual Basic Script) codes and programs.
+This is **where** I and Okmeque1 will be *storing all* of ***our*** VBS (Windows Visual Basic Script) codes and programs.
 
 > [!CAUTION]
 > 
@@ -30,9 +31,9 @@ This is **where** I will be *storing all* of ***my*** HTML (HyperText Markup Lan
 
 ## [`CPPSoft:`]
 
-This is **where** I will be *storing all* of ***my*** C & C++ codes and programs although it's name is CPPSoft (C++ Software).
+This is **where** I will be *storing all* of ***my*** C & C++ (including occasional C# & Objective-C) codes and programs although it's name is CPPSoft (C++ Software).
 
-The codes will be more *focused* on **C++** rather then **C** and also there will be lots of codes working with external devices, like NodeMCU boards.
+The codes will be more *focused* on **C++** rather then **the other languages of the C-family** and also there will be lots of codes working with external devices, like with NodeMCU boards.
 
 > [!TIP]
 > 
@@ -96,7 +97,7 @@ This is **where** I will be *storing all* of the ***office files I use at work.*
 
 ## [`PictureSoft:`]
 
-This is **where** I will be *storing all* of the **unique pictures I find interesting.**
+This is **where** I and Okmeque1 will be *storing all* of the **unique pictures I find interesting.**
 
 *For* **direct access**, [click here!](https://github.com/GamerSoft24/Software/tree/Main/PictureSoft)
 
@@ -132,4 +133,9 @@ For easy access to all working files and programs in this repository, use the [p
 
 This repository is licensed under the </ins>**BSD3**</ins> License.
 
-To use any program or file in this repository, you must agree to the **[license](/LICENSE)** and its terms of conditions, as well as ***any* and *all* disclaimers and warranty information (if applicable)**. We will ***not*** be liable for **any damages caused by any file, software package, individual program or other material from this repository *in your possession (this includes, but is not limited to, modification, execution or download of the files)*! This includes, but is not limited to, unintentional bugs, user error caused by an unclear prompt, clearly marked dangerous programs that may crash your computer or user negligence (didn't read the warnings) and more.**
+To use any material from this repository, you must agree to the **[license](/LICENSE)** and its terms of conditions, as well as ***any* and *all* disclaimers and warranty information (if applicable)**. We will ***not*** be liable for **any damages caused by any file, software package, individual program or other material from this repository *in your possession (this includes, but is not limited to, modification, execution or download of the files)*! This includes, but is not limited to, unintentional bugs, user error caused by an unclear prompt, clearly marked dangerous programs that may crash your computer or user negligence (didn't read the warnings) and more.**
+
+
+If you're not satisfied with the former, leave the repository.
+
+**NOTE:** In any situation where a warranty disclaimer is present in the `Software` repository, "we", "The Software Team", "The Devs", "The Developers" all refer to the main developers of this repository. A warranty disclaimer is a paragraph that includes "We will ***not*** be liable for **any damages caused by**", etc and explains that we aren't liable for any damages no matter what.
