@@ -1,6 +1,6 @@
 # BSD 3-Clause License:
 
-Copyright (c) 2024, T1taniumF0rge
+Copyright (c) 2024, Titan1um™ & T1taniumF0rge® Industries Incorporated
 
 Redistribution and use in source and binary forms, with or without
 modification, are permitted provided that the following conditions are met:
